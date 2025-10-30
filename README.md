@@ -3,4 +3,4 @@ Git tutorial
 - feature-A
 
 - fix-B 
-- feture-C
+- faeture-C
